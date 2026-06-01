@@ -1,0 +1,27 @@
+{
+  "name": "morning-idea-agent",
+  "version": "1.0.0",
+  "description": "Daily morning research agent that scrapes trending sources and generates product ideas via Claude API, delivered to Telegram",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "trigger.dev@latest dev",
+    "deploy": "trigger.dev@latest deploy",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "@trigger.dev/sdk": "^3.0.0",
+    "@mendable/firecrawl-js": "^1.4.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/node-telegram-bot-api": "^0.64.7",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
